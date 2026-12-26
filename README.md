@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 <!-- Top Row: 3 Wide GIFs / Images -->
 <table>
   <tr>
-    <td><img src="(https://wallpapersden.com/guts-cool-berserk-hd-art-wallpaper/)" width="280" alt="Banner 1" /></td>
+    <td><img src="https://wallpapersden.com/guts-cool-berserk-hd-art-wallpaper/" width="280" alt="Banner 1" /></td>
     <td><img src="URL_TO_GIF_2" width="280" alt="Banner 2" /></td>
     <td><img src="URL_TO_GIF_3" width="280" alt="Banner 3" /></td>
   </tr>
