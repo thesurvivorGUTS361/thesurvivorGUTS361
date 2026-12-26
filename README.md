@@ -24,18 +24,18 @@ Here are some ideas to get you started:
   <tr>
     <td><img src="7c85e18467448ee141457aaaede10075.jpg" width="280" alt="Banner 1" /></td>
     <td><img src="images (1).jpg" width="280" alt="Banner 2" /></td>
-    <td><img src="thesurvivorGUTS361/images.jpg" width="280" alt="Banner 3" /></td>
+    <td><img src="images.jpg" width="280" alt="Banner 3" /></td>
   </tr>
 </table>
 
 <!-- Second Row: 5 Portrait Images -->
 <table>
   <tr>
-    <td><img src="thesurvivorGUTS361/images (2).jpg" width="160" alt="Art 1" /></td>
-    <td><img src="thesurvivorGUTS361/images.jpg" width="160" alt="Art 2" /></td>
-    <td><img src="thesurvivorGUTS361/images (4).jpg" width="160" alt="Art 3" /></td>
-    <td><img src="thesurvivorGUTS361/images (3).jpg" width="160" alt="Art 4" /></td>
-    <td><img src="thesurvivorGUTS361/images (5).jpg" width="160" alt="Art 5" /></td>
+    <td><img src="images (2).jpg" width="160" alt="Art 1" /></td>
+    <td><img src="images.jpg" width="160" alt="Art 2" /></td>
+    <td><img src="images (4).jpg" width="160" alt="Art 3" /></td>
+    <td><img src="images (3).jpg" width="160" alt="Art 4" /></td>
+    <td><img src="images (5).jpg" width="160" alt="Art 5" /></td>
   </tr>
 </table>
 
