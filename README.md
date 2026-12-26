@@ -22,8 +22,7 @@ Here are some ideas to get you started:
 <!-- Top Row: 3 Wide GIFs / Images -->
 <table>
   <tr>
-    <td><img src="<img width="736" height="1206" alt="7c85e18467448ee141457aaaede10075" src="https://github.com/user-attachments/assets/c8386362-9f79-4b86-b91e-de6772f621b8" />
-" width="280" alt="Banner 1" /></td>
+    <td><img src="" width="280" alt="Banner 1" /></td>
     <td><img src="URL_TO_GIF_2" width="280" alt="Banner 2" /></td>
     <td><img src="URL_TO_GIF_3" width="280" alt="Banner 3" /></td>
   </tr>
